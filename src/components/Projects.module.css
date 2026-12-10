@@ -16,11 +16,10 @@
   background: var(--surface-2);
 }
 
+/* The width and height attributes from src/data/projects.ts give the real proportions. */
 .figure img {
   width: 100%;
-  aspect-ratio: 1200 / 482;
-  object-fit: cover;
-  object-position: top left;
+  height: auto;
 }
 
 .body {

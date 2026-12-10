@@ -31,9 +31,9 @@ export const projects: Project[] = [
     ],
     image: {
       src: '/interviewmirror.webp',
-      alt: 'InterviewMirror interview screen: the interviewer’s portrait on the left, the first question in Hebrew, an audio player and an answer box.',
-      width: 1200,
-      height: 482,
+      alt: 'InterviewMirror interview room: the talking avatar asks a question while the chat shows the conversation so far',
+      width: 1240,
+      height: 770,
     },
   },
   {
