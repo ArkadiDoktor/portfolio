@@ -1,0 +1,95 @@
+.list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.card {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.figure {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-2);
+}
+
+.figure img {
+  width: 100%;
+  aspect-ratio: 1200 / 482;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.body {
+  display: grid;
+  gap: 1.5rem;
+  padding: clamp(1.25rem, 3.5vw, 2.25rem);
+}
+
+.title {
+  font-size: clamp(1.4rem, 2.8vw, 1.75rem);
+  font-weight: 750;
+  letter-spacing: -0.025em;
+}
+
+.subtitle {
+  margin-top: 0.125rem;
+  color: var(--muted);
+}
+
+.description {
+  max-width: 70ch;
+}
+
+.highlights {
+  display: grid;
+  gap: 0.4rem;
+  max-width: 75ch;
+  padding-left: 1.1rem;
+  color: var(--muted);
+}
+
+.highlights li::marker {
+  color: var(--accent);
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.5rem;
+  padding: 0 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.links a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}

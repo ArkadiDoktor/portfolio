@@ -1,0 +1,43 @@
+.metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem 2rem;
+}
+
+.metric {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.125rem;
+  min-width: 0;
+}
+
+.value {
+  font-size: clamp(2rem, 4.5vw, 2.75rem);
+  font-weight: 750;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+
+.medium .value {
+  font-size: clamp(1.625rem, 3.5vw, 2.125rem);
+}
+
+.from {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.arrow {
+  margin: 0 0.3em;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+}
