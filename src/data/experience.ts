@@ -50,7 +50,8 @@ export const experience: Experience[] = [
           'A partner’s multi-tenant creator-management platform needed Telegram, with many operators sharing one account safely.',
         built:
           'A new MTProto gateway microservice (Fastify, GramJS) with per-account concurrency limits, a FLOOD_WAIT circuit breaker, single-flight cached reads and AES-256-GCM session encryption, on Google Cloud Run with IAM service auth and Cloud SQL. NestJS API work with TypeORM migrations and idempotency keys. A Telegram workspace in the Electron desktop app.',
-        result: 'Delivered end to end across the gateway, the API and the desktop app; the desktop work shipped in 4 beta releases.',
+        result:
+          'Delivered end to end across the gateway, the API and the desktop app; the desktop work shipped in 4 beta releases.',
         metrics: [
           { value: '3', label: 'parts, end to end: gateway, API, desktop app' },
           { value: '37', label: 'gateway tests' },
