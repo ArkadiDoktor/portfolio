@@ -73,7 +73,7 @@ export const experience: Experience[] = [
     ],
     also: [
       'A resumable media-transfer worker (Node.js streams, ffmpeg, DB ledger, heartbeat, stale-lock recovery).',
-      'A GPU preview-generation service (ONNX, MediaPipe, OpenCV).',
+      'A video and photo redaction service (ONNX, MediaPipe, OpenCV, ffmpeg) that blurs sensitive regions and fails closed: 113 of 115 production previews for about $0.62.',
     ],
   },
 ];
