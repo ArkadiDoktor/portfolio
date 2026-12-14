@@ -57,5 +57,5 @@ export const background: Background = {
       detail: 'Workforce-planning models and automated data reports for unit leadership.',
     },
   ],
-  languages: ['Hebrew (native)', 'Russian (native)', 'English (professional)'],
+  languages: ['Hebrew (native)', 'Russian (native)', 'English (fluent)'],
 };
